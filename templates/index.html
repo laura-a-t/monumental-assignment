@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Optimized Wall Build Visualizer</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="title">
+      <h1>Optimized Build Order</h1>
+      <p>Press <kbd>Enter</kbd> to build next brick. Press <kbd>R</kbd> to reset.</p>
+    </div>
+
+    <div class="controls">
+      <div id="progress">Loading…</div>
+      <button id="resetBtn" type="button">Reset</button>
+    </div>
+  </header>
+
+  <main class="content">
+    <section class="legend">
+      <h2>Strides</h2>
+      <div id="strideLegend" class="legendGrid"></div>
+    </section>
+
+    <section class="viz">
+      <div class="canvasWrap">
+        <svg id="wallSvg" role="img" aria-label="Wall visualization"></svg>
+      </div>
+    </section>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

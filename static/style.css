@@ -1,0 +1,154 @@
+:root {
+  --bg: #0f1216;
+  --panel: #151b22;
+  --text: #e7eef7;
+  --muted: #a9b4c0;
+  --wall-bg: #0b0e12;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 20px;
+  background: var(--panel);
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+.title h1 {
+  margin: 0 0 4px 0;
+  font-size: 18px;
+}
+
+.title p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+kbd {
+  padding: 2px 6px;
+  border-radius: 6px;
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.10);
+  font-size: 12px;
+}
+
+button {
+  padding: 8px 12px;
+  border-radius: 10px;
+  background: rgba(255,255,255,0.10);
+  color: var(--text);
+  border: 1px solid rgba(255,255,255,0.12);
+  cursor: pointer;
+}
+
+button:hover {
+  background: rgba(255,255,255,0.14);
+}
+
+.content {
+  padding: 20px;
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 16px;
+}
+
+.legend {
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 14px;
+  padding: 12px;
+  height: fit-content;
+}
+
+.legend h2 {
+  margin: 0 0 10px 0;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.legendGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8px;
+}
+
+.legendItem {
+  display: grid;
+  grid-template-columns: 18px 1fr auto;
+  gap: 10px;
+  align-items: center;
+  padding: 6px 8px;
+  border-radius: 10px;
+  background: rgba(0,0,0,0.2);
+  border: 1px solid rgba(255,255,255,0.06);
+}
+
+.swatch {
+  width: 18px;
+  height: 18px;
+  border-radius: 6px;
+}
+
+.label {
+  font-weight: 600;
+  font-size: 13px;
+}
+
+.meta {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.viz .canvasWrap {
+  width: 100%;
+  overflow: auto;
+  border-radius: 14px;
+  border: 1px solid rgba(255,255,255,0.08);
+  background: rgba(0,0,0,0.2);
+  padding: 12px;
+}
+
+.wallBg { fill: var(--wall-bg); }
+
+.brickStroke {
+  stroke: rgba(0,0,0,0.45);
+  stroke-width: 1;
+}
+
+.brickTextDesign {
+  fill: rgba(0,0,0,0.55);
+  font-size: 10px;
+  font-weight: 700;
+  pointer-events: none;
+}
+
+.brickTextBuilt {
+  fill: rgba(255,255,255,0.82);
+  font-size: 10px;
+  font-weight: 700;
+  pointer-events: none;
+}
+
+@media (max-width: 950px) {
+  .content {
+    grid-template-columns: 1fr;
+  }
+}
